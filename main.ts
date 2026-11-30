@@ -276,6 +276,7 @@ let talkedToTrader = false
 let hasCargo = false
 let pirateHitLock = false
 let boostTicks = 0
+let londonMessageShown = false
 
 game.splash("The Atlantic Trade Route", "Sail to the Caribbean and bring cargo to London")
 buildWorldMap()
@@ -437,8 +438,9 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.HomePort, function (player, port
         info.changeScoreBy(50)
         game.splash("Victory!", "You delivered the Caribbean cargo to London.")
         game.over(true)
-    } else if (!hasCargo && !onFoot) {
-        game.showLongText("The ship is back in London, but it has no cargo. Visit the Caribbean colony first.", DialogLayout.Bottom)
+    } else if (!hasCargo && !onFoot && !londonMessageShown) {
+        londonMessageShown = true
+        game.splash("No cargo yet", "Visit the Caribbean colony first.")
     }
 })
 
