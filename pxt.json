@@ -1,0 +1,23 @@
+{
+    "name": "atlantic_trade_route_beginner",
+    "description": "A beginner-friendly version of the Atlantic Trade Route game.",
+    "dependencies": {
+        "device": "*",
+        "atlantic_trade_route_assets": "github:tiqsoo/atlantic-trade-route-assets#03e26fd4c56da9fefc274e07f0a253cc55e771c4"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.32",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
