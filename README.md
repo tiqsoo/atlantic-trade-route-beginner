@@ -20,6 +20,6 @@ Sail from London to the British Caribbean colony, speak with the trader, collect
 
 ## Project notes
 
-- The original world map is reused from the earlier project.
+- The original 200×200 world map is generated in `main.ts`.
 - Original sprites are loaded through the `atlantic-trade-route-assets` MakeCode extension.
-- The game logic is intentionally kept in one short `main.ts` file with straightforward functions and event handlers.
+- The game logic is kept in one file with straightforward functions and event handlers.
